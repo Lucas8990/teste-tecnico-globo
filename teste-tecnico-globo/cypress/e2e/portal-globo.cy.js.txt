@@ -1,0 +1,10 @@
+teste-tecnico-globo/
+├─ cypress/
+│  └─ e2e/
+│     └─ portal-globo.cy.js
+├─ .github/
+│  └─ workflows/
+│     └─ cypress.yml
+├─ cypress.config.js
+├─ package.json
+└─ README.md
